@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "main": {
     "host": "s.ikms.eu.org",
     "balance_count": 5,
     "note": "主线路由 update-dns.mjs 从全部在线线路中按延迟择优写入 A 记录（需配置 Cloudflare 密钥）",
     "current": [
       {
-        "ip": "108.181.4.2",
-        "host": "s14.ikms.eu.org",
-        "latency_ms": 29
-      },
-      {
         "ip": "154.7.181.209",
         "host": "s10.ikms.eu.org",
+        "latency_ms": 31
+      },
+      {
+        "ip": "108.181.4.2",
+        "host": "s14.ikms.eu.org",
         "latency_ms": 31
       },
       {
@@ -24,7 +24,7 @@
       {
         "ip": "185.92.47.165",
         "host": "k.kms.edu.eu.org",
-        "latency_ms": 136
+        "latency_ms": 137
       },
       {
         "ip": "20.187.167.217",
@@ -32,7 +32,7 @@
         "latency_ms": 138
       }
     ],
-    "current_updated": "2026-12-23T19:42:49+08:00",
+    "current_updated": "2026-12-24T02:30:42+08:00",
     "balanced": true
   },
   "lines": [
@@ -40,9 +40,9 @@
       "id": "s01",
       "host": "s01.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 195,
+      "latency_ms": 175,
       "ip": "139.199.78.129",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -50,7 +50,7 @@
       ],
       "ips_total": 2,
       "ip_lat": {
-        "139.199.78.129": 195
+        "139.199.78.129": 177
       },
       "partial": true,
       "v4_ok": [
@@ -65,7 +65,7 @@
       "state": "ok",
       "latency_ms": 60,
       "ip": "162.223.90.90",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -76,10 +76,10 @@
       ],
       "ips_total": 6,
       "ip_lat": {
-        "162.223.90.90": 60,
-        "185.213.174.199": 144,
-        "158.178.234.166": 174,
-        "107.189.14.253": 155
+        "185.213.174.199": 146,
+        "158.178.234.166": 179,
+        "107.189.14.253": 159,
+        "162.223.90.90": 60
       },
       "partial": true,
       "trusted": true,
@@ -96,9 +96,9 @@
       "id": "s03",
       "host": "s03.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 175,
+      "latency_ms": 160,
       "ip": "8.210.148.24",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -106,7 +106,7 @@
       ],
       "ips_total": 1,
       "ip_lat": {
-        "8.210.148.24": 180
+        "8.210.148.24": 161
       },
       "partial": false,
       "v4_ok": [
@@ -119,9 +119,9 @@
       "id": "s04",
       "host": "s04.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 185,
+      "latency_ms": 175,
       "ip": "110.42.186.3",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -129,7 +129,7 @@
       ],
       "ips_total": 2,
       "ip_lat": {
-        "110.42.186.3": 187
+        "110.42.186.3": 176
       },
       "partial": true,
       "v4_ok": [
@@ -142,9 +142,9 @@
       "id": "s05",
       "host": "s05.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 190,
+      "latency_ms": 175,
       "ip": "119.29.100.23",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -152,7 +152,7 @@
       ],
       "ips_total": 2,
       "ip_lat": {
-        "119.29.100.23": 189
+        "119.29.100.23": 173
       },
       "partial": true,
       "v4_ok": [
@@ -165,9 +165,9 @@
       "id": "s06",
       "host": "s06.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 195,
+      "latency_ms": 220,
       "ip": "121.40.68.253",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -175,7 +175,7 @@
       ],
       "ips_total": 1,
       "ip_lat": {
-        "121.40.68.253": 197
+        "121.40.68.253": 222
       },
       "partial": false,
       "v4_ok": [
@@ -188,9 +188,9 @@
       "id": "s07",
       "host": "s07.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 210,
+      "latency_ms": 195,
       "ip": "121.40.68.253",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -198,7 +198,7 @@
       ],
       "ips_total": 1,
       "ip_lat": {
-        "121.40.68.253": 210
+        "121.40.68.253": 195
       },
       "partial": false,
       "v4_ok": [
@@ -210,32 +210,33 @@
     {
       "id": "s08",
       "host": "s08.ikms.eu.org",
-      "state": "down",
-      "latency_ms": 180,
+      "state": "ok",
+      "latency_ms": 235,
       "ip": "153.101.161.27",
-      "last_checked": "2026-12-23",
-      "consecutive_fail": 1,
+      "last_checked": "2026-12-24",
+      "consecutive_fail": 0,
       "source": "initial",
-      "ips_ok": [],
+      "ips_ok": [
+        "153.101.161.27"
+      ],
       "ips_total": 1,
       "ip_lat": {
-        "153.101.161.27": 178
+        "153.101.161.27": 234
       },
       "partial": false,
       "v4_ok": [
         "153.101.161.27"
       ],
       "v6_ok": [],
-      "stack": "v4",
-      "error": "全部 1 个 IP 均未通过 KMS 协议验证：153.101.161.27(TCP 连接失败)"
+      "stack": "v4"
     },
     {
       "id": "s09",
       "host": "s09.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 1275,
+      "latency_ms": 195,
       "ip": "162.14.106.167",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -249,7 +250,7 @@
       ],
       "v6_ok": [],
       "ip_lat": {
-        "162.14.106.167": 1274
+        "162.14.106.167": 193
       },
       "partial": false
     },
@@ -259,7 +260,7 @@
       "state": "ok",
       "latency_ms": 30,
       "ip": "154.7.181.209",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -280,9 +281,9 @@
       "id": "s11",
       "host": "s11.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 190,
+      "latency_ms": 175,
       "ip": "139.199.78.129",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -290,7 +291,7 @@
       ],
       "ips_total": 2,
       "ip_lat": {
-        "139.199.78.129": 188
+        "139.199.78.129": 177
       },
       "partial": true,
       "v4_ok": [
@@ -303,9 +304,9 @@
       "id": "s12",
       "host": "s12.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 1220,
+      "latency_ms": 165,
       "ip": "1.15.144.40",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "initial",
       "ips_ok": [
@@ -313,7 +314,7 @@
       ],
       "ips_total": 1,
       "ip_lat": {
-        "1.15.144.40": 1220
+        "1.15.144.40": 166
       },
       "partial": false,
       "v4_ok": [
@@ -326,9 +327,9 @@
       "id": "s13",
       "host": "s13.ikms.eu.org",
       "state": "ok",
-      "latency_ms": 160,
+      "latency_ms": 225,
       "ip": "152.70.94.22",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #7",
       "ips_ok": [
@@ -336,7 +337,7 @@
       ],
       "ips_total": 1,
       "ip_lat": {
-        "152.70.94.22": 159
+        "152.70.94.22": 226
       },
       "partial": false,
       "swapped_at": "2026-10-28",
@@ -356,11 +357,11 @@
         "108.181.4.2"
       ],
       "ips_total": 2,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "private submission",
       "ip_lat": {
-        "108.181.4.2": 29
+        "108.181.4.2": 31
       },
       "partial": true,
       "v4_ok": [
@@ -378,7 +379,7 @@
       "latency_ms": 175,
       "ips_total": 2,
       "partial": true,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #4",
       "added": "2026-10-26",
@@ -387,12 +388,12 @@
       "stack": "v4"
     },
     {
-      "state": "down",
-      "latency_ms": 220,
-      "ips_total": 1,
+      "state": "ok",
+      "latency_ms": 175,
+      "ips_total": 2,
       "partial": true,
-      "last_checked": "2026-12-23",
-      "consecutive_fail": 1,
+      "last_checked": "2026-12-24",
+      "consecutive_fail": 0,
       "source": "issue #4",
       "added": "2026-10-26",
       "key": "c2",
@@ -401,10 +402,10 @@
     },
     {
       "state": "ok",
-      "latency_ms": 175,
+      "latency_ms": 165,
       "ips_total": 1,
       "partial": false,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #4",
       "added": "2026-10-26",
@@ -414,10 +415,10 @@
     {
       "key": "c4",
       "state": "ok",
-      "latency_ms": 190,
+      "latency_ms": 215,
       "ips_total": 1,
       "partial": false,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #7",
       "added": "2026-10-27",
@@ -429,7 +430,7 @@
       "latency_ms": 140,
       "ips_total": 1,
       "partial": false,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #7",
       "added": "2026-10-27",
@@ -441,7 +442,7 @@
       "latency_ms": 135,
       "ips_total": 1,
       "partial": false,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "consecutive_fail": 0,
       "source": "issue #9",
       "added": "2026-10-28",
@@ -454,22 +455,22 @@
       "latency_ms": null,
       "ips_total": 1,
       "partial": false,
-      "consecutive_fail": 135,
+      "consecutive_fail": 136,
       "source": "private submission",
       "added": "2026-11-08",
-      "last_checked": "2026-12-23"
+      "last_checked": "2026-12-24"
     },
     {
       "key": "c8",
       "state": "ok",
       "trusted": true,
-      "latency_ms": 960,
+      "latency_ms": 625,
       "ips_total": 2,
       "partial": true,
       "consecutive_fail": 0,
       "source": "private submission",
       "added": "2026-11-09",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "stack": "v4"
     }
   ],
